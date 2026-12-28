@@ -1,0 +1,181 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* =================================
+   GLOBAL RESET
+================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+  background: #080d18;
+  color: #ffffff;
+  min-width: 320px;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+button,
+a,
+input,
+textarea {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: #7658e8;
+  color: white;
+}
+
+/* =================================
+   DESIGN SYSTEM - COLORS
+================================= */
+
+:root {
+  /* Global */
+  --bg-primary: #080d18;
+  --bg-secondary: #0c1424;
+  --bg-card: #111b2e;
+
+  --text-primary: #ffffff;
+  --text-secondary: #a2aec3;
+  --text-muted: #71809a;
+
+  --border-color: rgba(255, 255, 255, 0.08);
+
+  /* Home - Blue */
+  --home: #3985ff;
+  --home-gradient: linear-gradient(135deg, #2866d9, #3985ff);
+  --home-glow: rgba(57, 133, 255, 0.22);
+
+  /* About - Violet */
+  --about: #a477ff;
+  --about-gradient: linear-gradient(135deg, #7544dc, #a477ff);
+  --about-glow: rgba(164, 119, 255, 0.20);
+
+  /* Skills - Cyan */
+  --skills: #25d9d0;
+  --skills-gradient: linear-gradient(135deg, #079caa, #25d9d0);
+  --skills-glow: rgba(37, 217, 208, 0.20);
+
+  /* Projects - Purple */
+  --projects: #a66bff;
+  --projects-gradient: linear-gradient(135deg, #7434d4, #a66bff);
+  --projects-glow: rgba(166, 107, 255, 0.22);
+
+  /* Education - Orange */
+  --education: #ffad59;
+  --education-gradient: linear-gradient(135deg, #dc762d, #ffad59);
+  --education-glow: rgba(255, 173, 89, 0.20);
+
+  /* Contact - Pink */
+  --contact: #ff6fa8;
+  --contact-gradient: linear-gradient(135deg, #dc4384, #ff6fa8);
+  --contact-glow: rgba(255, 111, 168, 0.20);
+}
+
+/* =================================
+   COMMON SECTION SETTINGS
+================================= */
+
+section {
+  position: relative;
+  scroll-margin-top: 25px;
+  isolation: isolate;
+}
+
+/* Each section gets its own glow */
+
+#home {
+  --section-accent: var(--home);
+  --section-gradient: var(--home-gradient);
+  --section-glow: var(--home-glow);
+}
+
+#about {
+  --section-accent: var(--about);
+  --section-gradient: var(--about-gradient);
+  --section-glow: var(--about-glow);
+}
+
+#skills {
+  --section-accent: var(--skills);
+  --section-gradient: var(--skills-gradient);
+  --section-glow: var(--skills-glow);
+}
+
+#projects {
+  --section-accent: var(--projects);
+  --section-gradient: var(--projects-gradient);
+  --section-glow: var(--projects-glow);
+}
+
+#education {
+  --section-accent: var(--education);
+  --section-gradient: var(--education-gradient);
+  --section-glow: var(--education-glow);
+}
+
+#contact {
+  --section-accent: var(--contact);
+  --section-gradient: var(--contact-gradient);
+  --section-glow: var(--contact-glow);
+}
+
+/* =================================
+   COMMON ACCENT UTILITIES
+================================= */
+
+.section-eyebrow {
+  color: var(--section-accent, #8b7cff);
+}
+
+.section-accent-text {
+  color: var(--section-accent);
+}
+
+.section-accent-gradient {
+  background: var(--section-gradient);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.section-glow {
+  box-shadow: 0 0 28px var(--section-glow);
+}
+
+/* =================================
+   ACCESSIBILITY
+================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

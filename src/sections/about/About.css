@@ -1,0 +1,1007 @@
+
+/* =====================================================
+   ABOUT SECTION — PREMIUM HOLOGRAPHIC GLASS DESIGN
+   Theme: Midnight Navy | Electric Blue | Violet | Magenta
+===================================================== */
+
+/* -----------------------------------------------------
+   1. SECTION BASE
+----------------------------------------------------- */
+
+.about-section {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  min-height: 100vh;
+  min-height: 100dvh;
+
+  padding: 55px clamp(22px, 4.5%, 65px);
+
+  box-sizing: border-box;
+  background: #080d18;
+}
+
+/* -----------------------------------------------------
+   2. TECHNOLOGY BACKGROUND
+----------------------------------------------------- */
+
+.about-background {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+
+  overflow: hidden;
+  pointer-events: none;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(5, 10, 20, 0.35),
+      rgba(5, 10, 20, 0.52)
+    ),
+    url("../../assets/hero-tech-bg.png") center / cover no-repeat;
+}
+
+.about-glow {
+  position: absolute;
+
+  width: 440px;
+  height: 440px;
+
+  border-radius: 50%;
+  filter: blur(115px);
+  pointer-events: none;
+}
+
+.about-glow-one {
+  top: -190px;
+  right: -100px;
+
+  background: rgba(55, 125, 255, 0.20);
+}
+
+.about-glow-two {
+  bottom: -200px;
+  left: -120px;
+
+  background: rgba(165, 75, 255, 0.17);
+}
+
+.about-decoration-circle {
+  position: absolute;
+
+  width: 440px;
+  height: 440px;
+
+  top: 25%;
+  right: -280px;
+
+  border: 1px solid rgba(135, 150, 255, 0.13);
+  border-radius: 50%;
+
+  box-shadow:
+    0 0 0 45px rgba(135, 150, 255, 0.025),
+    0 0 0 90px rgba(135, 150, 255, 0.015);
+}
+
+/* -----------------------------------------------------
+   3. MAIN GLASS PANEL
+----------------------------------------------------- */
+
+.about-container {
+  position: relative;
+  isolation: isolate;
+  z-index: 1;
+
+  width: 100%;
+  max-width: 1250px;
+
+  margin: 0 auto;
+  padding: 42px 46px;
+
+  box-sizing: border-box;
+
+  border: 1px solid transparent;
+  border-radius: 24px;
+
+  background:
+    linear-gradient(
+      125deg,
+      rgba(17, 35, 65, 0.91) 0%,
+      rgba(13, 23, 47, 0.88) 48%,
+      rgba(32, 23, 59, 0.91) 100%
+    ) padding-box,
+    linear-gradient(
+      125deg,
+      #42d0ff 0%,
+      #527dff 35%,
+      #a36aff 72%,
+      #dc70ff 100%
+    ) border-box;
+
+  backdrop-filter: blur(17px) saturate(135%);
+  -webkit-backdrop-filter: blur(17px) saturate(135%);
+
+  box-shadow:
+    0 24px 65px rgba(0, 0, 0, 0.30),
+    0 0 16px rgba(55, 190, 255, 0.23),
+    0 0 35px rgba(102, 105, 255, 0.16),
+    0 0 55px rgba(174, 83, 255, 0.11);
+}
+
+/* Glossy reflection across the glass surface */
+
+.about-container::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+
+  border-radius: inherit;
+  pointer-events: none;
+
+  background:
+    linear-gradient(
+      115deg,
+      rgba(130, 200, 255, 0.13) 0%,
+      rgba(110, 150, 255, 0.045) 24%,
+      transparent 48%,
+      transparent 72%,
+      rgba(177, 115, 255, 0.10) 100%
+    );
+}
+
+/* Subtle upper glass highlight */
+
+.about-container::after {
+  content: "";
+
+  position: absolute;
+  top: 0;
+  left: 7%;
+
+  width: 86%;
+  height: 1px;
+
+  pointer-events: none;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(205, 225, 255, 0.52),
+    rgba(160, 145, 255, 0.40),
+    transparent
+  );
+}
+
+/* Keep content above decorative glass layers */
+
+.about-container > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* -----------------------------------------------------
+   4. SECTION HEADING
+----------------------------------------------------- */
+
+.about-heading {
+  margin-bottom: 42px;
+}
+
+.about-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+
+  margin-bottom: 16px;
+
+  color: #b8caff;
+
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.3px;
+}
+
+.about-eyebrow svg {
+  color: #6dd4ff;
+
+  filter:
+    drop-shadow(0 0 5px rgba(65, 190, 255, 0.7));
+}
+
+.about-heading h2 {
+  color: #f7f9ff;
+
+  font-size: clamp(36px, 4vw, 48px);
+  font-weight: 800;
+  letter-spacing: -1.8px;
+  line-height: 1.15;
+}
+
+.about-heading h2 span {
+  background: linear-gradient(
+    100deg,
+    #53d0ff,
+    #8192ff,
+    #c38aff
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.about-heading > p {
+  max-width: 550px;
+
+  margin-top: 12px;
+
+  color: #dce5f1;
+
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.about-heading-line {
+  width: 68px;
+  height: 3px;
+
+  margin-top: 20px;
+
+  border-radius: 5px;
+
+  background: linear-gradient(
+    90deg,
+    #45d1ff,
+    #7d78ff,
+    #c36cff
+  );
+
+  box-shadow:
+    0 0 10px rgba(87, 151, 255, 0.55);
+}
+
+/* -----------------------------------------------------
+   5. MAIN TWO-COLUMN LAYOUT
+----------------------------------------------------- */
+
+.about-layout {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 0.95fr)
+    minmax(0, 1.05fr);
+
+  align-items: start;
+  gap: 48px;
+}
+
+/* -----------------------------------------------------
+   6. INTRODUCTION
+----------------------------------------------------- */
+
+.about-introduction {
+  max-width: 540px;
+  min-width: 0;
+}
+
+.about-subtitle {
+  display: block;
+
+  margin-bottom: 16px;
+
+  color: #8fcaff;
+
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.3px;
+}
+
+.about-introduction h3 {
+  max-width: 480px;
+
+  color: #f7f9ff;
+
+  font-size: clamp(28px, 3vw, 38px);
+  font-weight: 750;
+  line-height: 1.22;
+  letter-spacing: -0.9px;
+}
+
+.about-introduction h3 span {
+  display: block;
+
+  background: linear-gradient(
+    100deg,
+    #48cfff,
+    #8292ff,
+    #c28aff
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.about-paragraph {
+  margin-top: 16px;
+
+  color: #d8e2ef;
+
+  font-size: 16px;
+  line-height: 1.82;
+  letter-spacing: 0.05px;
+}
+
+.about-paragraph:first-of-type {
+  color: #e8eef7;
+}
+
+.about-paragraph strong {
+  color: #f2f7ff;
+  font-weight: 650;
+}
+
+/* -----------------------------------------------------
+   7. DEVELOPMENT INTEREST CARD
+----------------------------------------------------- */
+
+.about-focus-card {
+  position: relative;
+  overflow: hidden;
+
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  margin-top: 27px;
+  padding: 18px;
+
+  border: 1px solid rgba(113, 157, 240, 0.30);
+  border-radius: 13px;
+
+  background:
+    linear-gradient(
+      120deg,
+      rgba(27, 56, 91, 0.76),
+      rgba(27, 36, 76, 0.70),
+      rgba(48, 34, 83, 0.68)
+    );
+
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.045),
+    0 8px 22px rgba(0, 0, 0, 0.13);
+
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.about-focus-card:hover {
+  transform: translateY(-3px);
+
+  border-color: rgba(108, 183, 255, 0.65);
+
+  box-shadow:
+    0 0 20px rgba(65, 148, 255, 0.15),
+    inset 0 1px 0 rgba(255, 255, 255, 0.07);
+}
+
+.about-focus-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+
+  width: 45px;
+  height: 45px;
+
+  color: #8bdcff;
+
+  border: 1px solid rgba(94, 184, 255, 0.42);
+  border-radius: 11px;
+
+  background: linear-gradient(
+    135deg,
+    rgba(52, 145, 255, 0.22),
+    rgba(123, 96, 255, 0.19)
+  );
+
+  box-shadow:
+    0 0 14px rgba(57, 133, 255, 0.14);
+}
+
+.about-focus-content {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+
+  min-width: 0;
+}
+
+.about-focus-content span {
+  color: #a9bfff;
+
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.about-focus-content strong {
+  color: #f0f4ff;
+
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+/* -----------------------------------------------------
+   8. PROJECT BUTTON
+----------------------------------------------------- */
+
+.about-project-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  margin-top: 25px;
+  padding: 13px 19px;
+
+  color: #ffffff;
+
+  border: 1px solid rgba(151, 170, 255, 0.55);
+  border-radius: 10px;
+
+  background: linear-gradient(
+    110deg,
+    #278fff,
+    #665cff,
+    #8651e9
+  );
+
+  box-shadow:
+    0 5px 18px rgba(58, 112, 255, 0.20),
+    inset 0 1px 0 rgba(255, 255, 255, 0.18);
+
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 650;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    filter 0.25s ease;
+}
+
+.about-project-button:hover {
+  transform: translateY(-3px);
+
+  filter: brightness(1.12);
+
+  box-shadow:
+    0 8px 25px rgba(76, 112, 255, 0.34),
+    0 0 18px rgba(153, 94, 255, 0.18);
+}
+
+.about-project-button:focus-visible {
+  outline: 2px solid #75d7ff;
+  outline-offset: 4px;
+}
+
+/* -----------------------------------------------------
+   9. HIGHLIGHTS HEADING
+----------------------------------------------------- */
+
+.about-highlights {
+  width: 100%;
+  min-width: 0;
+}
+
+.about-highlights-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 23px;
+}
+
+.about-highlights-heading > div:first-child > span {
+  color: #aebfff;
+
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.about-highlights-heading h3 {
+  margin-top: 7px;
+
+  color: #f1f4ff;
+
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.about-heading-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 42px;
+  height: 42px;
+
+  color: #c6a1ff;
+
+  border: 1px solid rgba(172, 132, 255, 0.42);
+  border-radius: 11px;
+
+  background: linear-gradient(
+    135deg,
+    rgba(85, 109, 255, 0.18),
+    rgba(160, 91, 255, 0.16)
+  );
+
+  box-shadow:
+    0 0 15px rgba(149, 99, 255, 0.12);
+}
+
+/* -----------------------------------------------------
+   10. HIGHLIGHT CARDS GRID
+----------------------------------------------------- */
+
+.about-cards-grid {
+  display: grid;
+
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+/* -----------------------------------------------------
+   11. ACCENTED GLASS HIGHLIGHT CARDS
+----------------------------------------------------- */
+
+.about-highlight-card {
+  position: relative;
+  overflow: hidden;
+
+  --card-accent-rgb: 89, 177, 255;
+
+  min-height: 172px;
+  padding: 21px;
+
+  box-sizing: border-box;
+
+  border: 1px solid rgba(var(--card-accent-rgb), 0.28);
+  border-radius: 14px;
+
+  background:
+    radial-gradient(
+      circle at 100% 0%,
+      rgba(var(--card-accent-rgb), 0.18),
+      transparent 48%
+    ),
+    linear-gradient(
+      145deg,
+      rgba(27, 48, 70, 0.9),
+      rgba(16, 28, 45, 0.95) 78%
+    );
+
+  backdrop-filter: blur(12px) saturate(125%);
+  -webkit-backdrop-filter: blur(12px) saturate(125%);
+
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.055),
+    0 8px 22px rgba(0, 0, 0, 0.17);
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* Thin neon reflection on card top */
+
+.about-highlight-card::before {
+  content: "";
+
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  width: 48%;
+  height: 2px;
+
+  background: linear-gradient(
+    90deg,
+    rgba(var(--card-accent-rgb), 0.95),
+    rgba(var(--card-accent-rgb), 0)
+  );
+
+  opacity: 0.8;
+
+  transition:
+    width 0.3s ease,
+    opacity 0.3s ease;
+}
+
+/* Soft glass reflection */
+
+.about-highlight-card::after {
+  content: "";
+
+  position: absolute;
+  top: 0;
+  right: 0;
+
+  width: 110px;
+  height: 110px;
+
+  pointer-events: none;
+
+  background: radial-gradient(
+    circle at top right,
+    rgba(var(--card-accent-rgb), 0.16),
+    transparent 72%
+  );
+}
+
+.about-highlight-card:nth-child(2) {
+  --card-accent-rgb: 174, 145, 255;
+
+  background:
+    radial-gradient(
+      circle at 100% 0%,
+      rgba(var(--card-accent-rgb), 0.2),
+      transparent 48%
+    ),
+    linear-gradient(
+      145deg,
+      rgba(54, 43, 83, 0.9),
+      rgba(25, 27, 46, 0.95) 78%
+    );
+}
+
+.about-highlight-card:nth-child(3) {
+  --card-accent-rgb: 76, 205, 177;
+
+  background:
+    radial-gradient(
+      circle at 100% 0%,
+      rgba(var(--card-accent-rgb), 0.18),
+      transparent 48%
+    ),
+    linear-gradient(
+      145deg,
+      rgba(29, 69, 67, 0.9),
+      rgba(18, 34, 43, 0.95) 78%
+    );
+}
+
+.about-highlight-card:nth-child(4) {
+  --card-accent-rgb: 255, 183, 105;
+
+  background:
+    radial-gradient(
+      circle at 100% 0%,
+      rgba(var(--card-accent-rgb), 0.18),
+      transparent 48%
+    ),
+    linear-gradient(
+      145deg,
+      rgba(77, 54, 39, 0.9),
+      rgba(36, 31, 37, 0.95) 78%
+    );
+}
+
+.about-highlight-card:hover {
+  transform: translateY(-4px);
+
+  border-color: rgba(var(--card-accent-rgb), 0.68);
+
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.09),
+    0 13px 28px rgba(0, 0, 0, 0.24),
+    0 0 22px rgba(var(--card-accent-rgb), 0.17);
+}
+
+.about-highlight-card:hover::before {
+  width: 85%;
+  opacity: 1;
+}
+
+/* -----------------------------------------------------
+   12. CARD ICONS AND NUMBERS
+----------------------------------------------------- */
+
+.about-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 18px;
+}
+
+.about-highlight-icon {
+  position: relative;
+  z-index: 1;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 44px;
+  height: 44px;
+
+  color: rgb(var(--card-accent-rgb));
+
+  border: 1px solid rgba(var(--card-accent-rgb), 0.42);
+  border-radius: 11px;
+
+  background: linear-gradient(
+    135deg,
+    rgba(var(--card-accent-rgb), 0.23),
+    rgba(var(--card-accent-rgb), 0.08)
+  );
+
+  box-shadow:
+    0 0 13px rgba(var(--card-accent-rgb), 0.12);
+
+  transition:
+    color 0.3s ease,
+    border-color 0.3s ease,
+    background 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.about-highlight-card:hover .about-highlight-icon {
+  color: #ffffff;
+
+  border-color: rgba(var(--card-accent-rgb), 0.78);
+
+  background: linear-gradient(
+    135deg,
+    rgba(var(--card-accent-rgb), 0.34),
+    rgba(var(--card-accent-rgb), 0.18)
+  );
+
+  box-shadow:
+    0 0 18px rgba(var(--card-accent-rgb), 0.25);
+}
+
+.about-card-number {
+  color: rgba(var(--card-accent-rgb), 0.95);
+
+  font-family: "Courier New", monospace;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* -----------------------------------------------------
+   13. CARD TYPOGRAPHY
+----------------------------------------------------- */
+
+.about-highlight-card h4 {
+  margin-bottom: 9px;
+
+  color: #f4f7fc;
+
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: -0.2px;
+}
+
+.about-highlight-card p {
+  color: #d8e2ef;
+
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+/* Bottom neon accent */
+
+.about-card-bottom-line {
+  position: absolute;
+  bottom: 0;
+  left: 21px;
+
+  width: 0;
+  height: 2px;
+
+  background: linear-gradient(
+    90deg,
+    rgba(var(--card-accent-rgb), 0.95),
+    rgba(var(--card-accent-rgb), 0.2)
+  );
+
+  box-shadow: 0 0 8px rgba(var(--card-accent-rgb), 0.38);
+
+  transition: width 0.35s ease;
+}
+
+.about-highlight-card:hover .about-card-bottom-line {
+  width: calc(100% - 42px);
+}
+
+/* -----------------------------------------------------
+   14. LAPTOP RESPONSIVE
+----------------------------------------------------- */
+
+@media (max-width: 1200px) {
+  .about-section {
+    padding: 45px 3%;
+  }
+
+  .about-container {
+    padding: 36px;
+  }
+
+  .about-layout {
+    gap: 30px;
+  }
+
+  .about-highlight-card {
+    padding: 18px;
+  }
+}
+
+/* -----------------------------------------------------
+   15. TABLET RESPONSIVE
+----------------------------------------------------- */
+
+@media (max-width: 900px) {
+  .about-section {
+    min-height: auto;
+    padding: 55px 5%;
+  }
+
+  .about-container {
+    padding: 35px;
+  }
+
+  .about-heading {
+    margin-bottom: 38px;
+  }
+
+  .about-layout {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .about-introduction {
+    max-width: 700px;
+  }
+
+  .about-introduction h3 {
+    max-width: 600px;
+  }
+
+  .about-highlights {
+    max-width: 700px;
+  }
+}
+
+/* -----------------------------------------------------
+   16. MOBILE RESPONSIVE
+----------------------------------------------------- */
+
+@media (max-width: 600px) {
+  .about-section {
+    padding: 35px 4%;
+  }
+
+  .about-container {
+    padding: 25px 19px;
+    border-radius: 19px;
+  }
+
+  .about-heading {
+    margin-bottom: 32px;
+  }
+
+  .about-heading h2 {
+    font-size: 34px;
+  }
+
+  .about-heading > p {
+    font-size: 14px;
+  }
+
+  .about-introduction h3 {
+    font-size: 28px;
+  }
+
+  .about-paragraph {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .about-focus-card {
+    padding: 14px;
+    gap: 12px;
+  }
+
+  .about-focus-content strong {
+    font-size: 13px;
+  }
+
+  .about-project-button {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .about-highlights-heading h3 {
+    font-size: 21px;
+  }
+
+  .about-cards-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .about-highlight-card {
+    min-height: 155px;
+    padding: 19px;
+  }
+
+  .about-highlight-card p {
+    font-size: 14px;
+  }
+}
+
+/* -----------------------------------------------------
+   17. SMALL MOBILE
+----------------------------------------------------- */
+
+@media (max-width: 380px) {
+  .about-container {
+    padding: 22px 15px;
+  }
+
+  .about-heading h2 {
+    font-size: 30px;
+  }
+
+  .about-introduction h3 {
+    font-size: 25px;
+  }
+
+  .about-focus-content strong {
+    font-size: 12px;
+  }
+
+  .about-highlight-card {
+    padding: 16px;
+  }
+}
+
+/* -----------------------------------------------------
+   18. ACCESSIBILITY
+----------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .about-highlight-card,
+  .about-focus-card,
+  .about-project-button,
+  .about-highlight-icon,
+  .about-card-bottom-line,
+  .about-highlight-card::before {
+    transition: none;
+  }
+
+  .about-highlight-card:hover,
+  .about-focus-card:hover,
+  .about-project-button:hover {
+    transform: none;
+  }
+}
