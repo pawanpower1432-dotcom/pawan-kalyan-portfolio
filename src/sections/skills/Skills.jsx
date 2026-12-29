@@ -3,6 +3,7 @@ import "./Skills.css";
 
 import {
   Code2,
+  BrainCircuit,
   Monitor,
   Server,
   Database,
@@ -175,11 +176,17 @@ function Skills() {
 
         {/* Footer Note */}
         <div className="skills-footer">
-          <Sparkles size={16} />
+          <BrainCircuit size={24} />
+
           <p>
             Continuously learning and improving through
             hands-on development and practical projects.
           </p>
+
+          <Sparkles
+            className="skills-footer-decoration"
+            size={24}
+          />
         </div>
 
       </div>

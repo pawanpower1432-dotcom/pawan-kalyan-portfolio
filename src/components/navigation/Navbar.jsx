@@ -68,13 +68,15 @@ function Navbar({ activeSection, onNavigate }) {
       <header className="mobile-header">
         <div className="sidebar-brand">
           <div className="sidebar-logo">
-            <span className="sidebar-logo-icon">
-              <Code2 size={21} />
-            </span>
+            <img
+              src="/pk-logo.png"
+              alt="PK Logo"
+              className="mobile-brand-logo"
+            />
 
             <div className="sidebar-brand-caption">
-              <strong>PK</strong>
-              <span>DEVELOPER PORTFOLIO</span>
+              <strong>PAWAN KALYAN</strong>
+              <span>SOFTWARE DEVELOPER</span>
             </div>
           </div>
         </div>

@@ -391,15 +391,13 @@ function Contact() {
         </div>
 
         {/* Bottom Footer */}
-        <div className="contact-footer">
 
+        <div className="contact-footer">
           <div className="contact-footer-icon">
-            <Code2 size={20} />
+            <MessageCircle size={24} />
           </div>
 
           <div className="contact-footer-content">
-         
-
             <p>
               Every meaningful connection starts with a conversation.
             </p>
@@ -409,7 +407,6 @@ function Contact() {
             className="contact-footer-decoration"
             size={24}
           />
-
         </div>
 
       </div>

@@ -726,3 +726,66 @@
     transition: none;
   }
 }
+
+@media (max-width: 900px) {
+  .mobile-header {
+    height: 70px;
+    padding: 0 24px;
+    background: rgba(8, 13, 24, 0.96);
+    border-bottom: 1px solid rgba(94, 234, 212, 0.16);
+  }
+
+  .mobile-header .sidebar-logo {
+    gap: 12px;
+  }
+
+  .mobile-brand-logo {
+    width: 46px;
+    height: 46px;
+    object-fit: contain;
+    flex-shrink: 0;
+  }
+
+  .mobile-header .sidebar-brand-caption {
+    gap: 3px;
+  }
+
+  .mobile-header .sidebar-brand-caption strong {
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: 0.7px;
+  }
+
+  .mobile-header .sidebar-brand-caption span {
+    font-size: 9px;
+    letter-spacing: 1.6px;
+    color: #8da8b9;
+  }
+
+  .sidebar-menu-button {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: rgba(20, 184, 166, 0.07);
+  }
+}
+
+@media (max-width: 480px) {
+  .mobile-header {
+    height: 64px;
+    padding: 0 16px;
+  }
+
+  .mobile-brand-logo {
+    width: 42px;
+    height: 42px;
+  }
+
+  .mobile-header .sidebar-brand-caption strong {
+    font-size: 14px;
+  }
+
+  .mobile-header .sidebar-brand-caption span {
+    font-size: 8px;
+  }
+}

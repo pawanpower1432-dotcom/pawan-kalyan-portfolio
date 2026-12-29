@@ -2,6 +2,7 @@
 import {
   ArrowUpRight,
   Code2,
+  FolderGit2,
   CheckCircle2,
   Clock3,
   Sparkles,
@@ -257,7 +258,7 @@ function Projects({ onNavigate }) {
 
         <div className="projects-note">
           <div className="projects-note-icon">
-            <Code2 size={21} />
+            <FolderGit2 size={24} />
           </div>
 
           <div className="projects-note-content">
