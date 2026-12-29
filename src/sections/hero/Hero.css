@@ -34,17 +34,13 @@
   pointer-events: none;
 
   background-image:
-    linear-gradient(
-      90deg,
+    linear-gradient(90deg,
       rgba(6, 10, 20, 0.55),
       rgba(6, 10, 20, 0.22) 50%,
-      rgba(6, 10, 20, 0.55)
-    ),
-    linear-gradient(
-      180deg,
+      rgba(6, 10, 20, 0.55)),
+    linear-gradient(180deg,
       rgba(6, 10, 20, 0.35),
-      rgba(6, 10, 20, 0.72)
-    ),
+      rgba(6, 10, 20, 0.72)),
     url("../../assets/hero-tech-bg.png");
 
   background-size: cover;
@@ -54,7 +50,7 @@
 
 /* Hide old CSS decorations.
    The new PNG replaces them. */
-.hero-pattern-background > * {
+.hero-pattern-background>* {
   display: none;
 }
 
@@ -72,13 +68,11 @@
   padding: 1.5px;
   border-radius: 28px;
 
-  background: linear-gradient(
-    125deg,
-    rgba(103, 232, 249, 0.85) 0%,
-    rgba(59, 130, 246, 0.72) 32%,
-    rgba(139, 92, 246, 0.72) 68%,
-    rgba(192, 132, 252, 0.88) 100%
-  );
+  background: linear-gradient(125deg,
+      rgba(103, 232, 249, 0.85) 0%,
+      rgba(59, 130, 246, 0.72) 32%,
+      rgba(139, 92, 246, 0.72) 68%,
+      rgba(192, 132, 252, 0.88) 100%);
 
   box-shadow:
     0 0 18px rgba(56, 189, 248, 0.28),
@@ -109,12 +103,10 @@
   background:
     radial-gradient(820px 360px at 14% 0%, rgba(56, 189, 248, 0.24), transparent 62%),
     radial-gradient(720px 380px at 88% 100%, rgba(168, 85, 247, 0.22), transparent 62%),
-    linear-gradient(
-      135deg,
+    linear-gradient(135deg,
       rgba(10, 18, 38, 0.88) 0%,
       rgba(14, 24, 54, 0.84) 52%,
-      rgba(22, 16, 48, 0.90) 100%
-    );
+      rgba(22, 16, 48, 0.90) 100%);
 
   backdrop-filter: blur(20px) saturate(165%);
   -webkit-backdrop-filter: blur(15px) saturate(165%);
@@ -136,12 +128,10 @@
   width: 136%;
   height: 74%;
 
-  background: linear-gradient(
-    162deg,
-    rgba(255, 255, 255, 0.11) 0%,
-    rgba(186, 230, 253, 0.08) 38%,
-    transparent 60%
-  );
+  background: linear-gradient(162deg,
+      rgba(255, 255, 255, 0.11) 0%,
+      rgba(186, 230, 253, 0.08) 38%,
+      transparent 60%);
 
   transform: rotate(-8deg);
   pointer-events: none;
@@ -155,11 +145,9 @@
   inset: auto 0 0 0;
   height: 110px;
 
-  background: linear-gradient(
-    to top,
-    rgba(56, 189, 248, 0.08),
-    transparent
-  );
+  background: linear-gradient(to top,
+      rgba(56, 189, 248, 0.08),
+      transparent);
 
   pointer-events: none;
   z-index: 0;
@@ -192,11 +180,9 @@
   border: 1px solid rgba(125, 211, 252, 0.45);
   border-radius: 30px;
 
-  background: linear-gradient(
-    135deg,
-    rgba(56, 189, 248, 0.20),
-    rgba(99, 102, 241, 0.14)
-  );
+  background: linear-gradient(135deg,
+      rgba(56, 189, 248, 0.20),
+      rgba(99, 102, 241, 0.14));
 
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.25),
@@ -237,14 +223,12 @@
 }
 
 .hero-name {
-  background: linear-gradient(
-    180deg,
-    #fffef5 0%,
-    #ffe08a 22%,
-    #ffbc3f 48%,
-    #ff8735 76%,
-    #ff5e5b 100%
-  );
+  background: linear-gradient(180deg,
+      #fffef5 0%,
+      #ffe08a 22%,
+      #ffbc3f 48%,
+      #ff8735 76%,
+      #ff5e5b 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -318,12 +302,10 @@
   color: #ffffff;
   border: 1px solid rgba(224, 242, 254, 0.28);
 
-  background: linear-gradient(
-    120deg,
-    #38bdf8 0%,
-    #3b82f6 52%,
-    #8b5cf6 100%
-  );
+  background: linear-gradient(120deg,
+      #38bdf8 0%,
+      #3b82f6 52%,
+      #8b5cf6 100%);
 
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.35),
@@ -341,11 +323,9 @@
   color: #f0f7ff;
 
   border: 1px solid rgba(147, 197, 253, 0.48);
-  background: linear-gradient(
-    155deg,
-    rgba(30, 58, 138, 0.48),
-    rgba(15, 23, 42, 0.78)
-  );
+  background: linear-gradient(155deg,
+      rgba(30, 58, 138, 0.48),
+      rgba(15, 23, 42, 0.78));
 
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18);
 }
@@ -353,11 +333,9 @@
 .secondary-btn:hover {
   color: #ffffff;
   border-color: #93c5fd;
-  background: linear-gradient(
-    155deg,
-    rgba(56, 189, 248, 0.22),
-    rgba(124, 58, 237, 0.24)
-  );
+  background: linear-gradient(155deg,
+      rgba(56, 189, 248, 0.22),
+      rgba(124, 58, 237, 0.24));
   transform: translateY(-3px);
 }
 
@@ -386,11 +364,9 @@
   border: 1px solid rgba(147, 197, 253, 0.34);
   border-radius: 12px;
 
-  background: linear-gradient(
-    155deg,
-    rgba(30, 41, 82, 0.72),
-    rgba(10, 18, 38, 0.85)
-  );
+  background: linear-gradient(155deg,
+      rgba(30, 41, 82, 0.72),
+      rgba(10, 18, 38, 0.85));
 
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18);
 
@@ -404,18 +380,17 @@
   transform: translateY(-3px);
 }
 
+
 /* =========================================
-   PROFILE CARD
+   PROFILE CARD - FULL PORTRAIT IMAGE
 ========================================= */
 
 .hero-profile-section {
   position: relative;
   z-index: 1;
-
   display: flex;
   align-items: center;
   justify-content: center;
-
   width: 100%;
   min-width: 0;
 }
@@ -423,160 +398,80 @@
 .hero-profile-card {
   position: relative;
   overflow: hidden;
-
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-
-  width: min(100%, 310px);
-  min-height: 380px;
-
-  padding: 35px 20px;
-
+  width: min(100%, 340px);
+  height: 440px;
+  padding: 0;
   box-sizing: border-box;
-
-  border: 1px solid rgba(186, 230, 253, 0.42);
+  border: 2px solid transparent;
   border-radius: 25px;
-
   background:
-    radial-gradient(280px 180px at 50% 0%, rgba(125, 211, 252, 0.28), transparent 65%),
-    linear-gradient(
-      150deg,
-      rgba(22, 58, 122, 0.92),
-      rgba(30, 34, 96, 0.92) 55%,
-      rgba(67, 36, 128, 0.94)
-    );
-
+    linear-gradient(145deg, #163a7a, #432480) padding-box,
+    linear-gradient(135deg, #67e8f9 0%, #3b82f6 48%, #c084fc 100%) border-box;
   box-shadow:
-    inset 0 1.5px 0 rgba(255, 255, 255, 0.34),
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.25),
+    0 0 16px rgba(56, 189, 248, 0.24),
+    0 0 32px rgba(139, 92, 246, 0.18),
     0 18px 45px rgba(2, 6, 23, 0.65);
 }
 
-.hero-profile-card::before {
-  content: "";
+.hero-profile-ring {
   position: absolute;
-  top: -35%;
-  left: -30%;
-  width: 160%;
-  height: 68%;
+  inset: 2px;
+  z-index: 1;
+  overflow: hidden;
+  border: none;
+  border-radius: 22px;
+  background: none;
+  box-shadow: none;
+}
 
-  background: linear-gradient(
-    165deg,
-    rgba(255, 255, 255, 0.20),
-    transparent 65%
-  );
-
-  transform: rotate(-10deg);
-  pointer-events: none;
+.hero-profile-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 25%;
+  border-radius: inherit;
 }
 
 .hero-profile-code {
   position: absolute;
-  top: -15px;
-  right: -12px;
-
+  z-index: 3;
+  top: 12px;
+  right: 12px;
   display: flex;
   align-items: center;
   justify-content: center;
-
-  width: 65px;
-  height: 65px;
-
-  color: #ffffff;
-
+  width: 48px;
+  height: 48px;
+  color: #fff;
   border: 1px solid rgba(224, 242, 254, 0.42);
   border-radius: 50%;
-
-  background: linear-gradient(
-    135deg,
-    #38bdf8,
-    #7c3aed
-  );
-
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.45),
-    0 8px 22px rgba(99, 102, 241, 0.38);
+  background: linear-gradient(135deg, #38bdf8, #7c3aed);
+  box-shadow: 0 8px 22px rgba(99, 102, 241, 0.38);
 }
 
-.hero-profile-ring {
-  position: relative;
-  z-index: 1;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  width: 150px;
-  height: 150px;
-
-  color: #f0f9ff;
-
-  border: 2px solid transparent;
-  border-radius: 50%;
-
-  background:
-    linear-gradient(#13295e, #13295e) padding-box,
-    linear-gradient(130deg, #7dd3fc, #c084fc) border-box;
-
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.25),
-    0 0 26px rgba(56, 189, 248, 0.28);
-}
-
-.hero-profile-initials {
-  position: relative;
-  z-index: 1;
-
-  margin-top: 18px;
-
-  color: #ffffff;
-
-  font-size: 30px;
-  font-weight: 800;
-  letter-spacing: 2px;
-  text-shadow: 0 2px 12px rgba(2, 6, 23, 0.55);
-}
-
-.hero-profile-card h3 {
-  position: relative;
-  z-index: 1;
-
-  margin-top: 8px;
-
-  color: #f8fafc;
-  font-size: 15px;
-  font-weight: 700;
-}
-
-.hero-profile-card > p {
-  position: relative;
-  z-index: 1;
-
-  margin-top: 8px;
-
-  color: #cbd5e1;
-  font-size: 12px;
-}
-
+.hero-profile-card::before,
 .hero-profile-wave {
-  position: absolute;
-  bottom: -35px;
-  left: -10%;
-
-  width: 120%;
-  height: 95px;
-
-  border-radius: 50% 50% 0 0;
-
-  background: linear-gradient(
-    100deg,
-    rgba(56, 189, 248, 0.42),
-    rgba(168, 85, 247, 0.48)
-  );
-
-  transform: rotate(-5deg);
+  display: none;
 }
+
+/* Tablet */
+@media (max-width: 900px) {
+  .hero-profile-card {
+    width: min(100%, 340px);
+    height: 420px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .hero-profile-card {
+    width: min(100%, 300px);
+    height: 390px;
+  }
+}
+
 
 /* =========================================
    ANIMATION
@@ -611,11 +506,6 @@
   .hero-profile-card {
     max-width: 270px;
     min-height: 350px;
-  }
-
-  .hero-profile-ring {
-    width: 130px;
-    height: 130px;
   }
 }
 
@@ -717,11 +607,6 @@
   .hero-profile-card {
     max-width: 270px;
     min-height: 325px;
-  }
-
-  .hero-profile-ring {
-    width: 125px;
-    height: 125px;
   }
 }
 

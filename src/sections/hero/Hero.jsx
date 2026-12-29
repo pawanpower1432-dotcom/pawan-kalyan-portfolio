@@ -8,6 +8,8 @@ import {
   UserRound,
 } from "lucide-react";
 
+import profileImage from "../../assets/profile.png";
+
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 
 const SOCIAL_LINKS = [
@@ -169,21 +171,13 @@ function Hero({ onNavigate }) {
 
             <div className="hero-profile-card">
 
-              <div className="hero-profile-code">
-                <Code2 size={23} />
-              </div>
-
               <div className="hero-profile-ring">
-                <UserRound size={85} strokeWidth={1.2} />
+                <img
+                  src={profileImage}
+                  alt="Pawan Kalyan - Software Developer"
+                  className="hero-profile-image"
+                />
               </div>
-
-              <span className="hero-profile-initials">
-                PK
-              </span>
-
-              <h3>Profile Photo</h3>
-
-              <p>Photo Coming Soon</p>
 
               <div className="hero-profile-wave" />
 

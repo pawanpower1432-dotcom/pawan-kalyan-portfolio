@@ -14,6 +14,8 @@ import {
   Sparkles,
 } from "lucide-react";
 
+import sidebarProfile from "../../assets/sidebar-profile.png";
+
 import "./Navbar.css";
 
 const navLinks = [
@@ -106,7 +108,14 @@ function Navbar({ activeSection, onNavigate }) {
           <div className="profile-gloss profile-gloss-two" />
 
           <div className="sidebar-avatar-wrapper">
-            <div className="sidebar-avatar">PK</div>
+            <div className="sidebar-avatar">
+              <img
+                src={sidebarProfile}
+                alt="Pawan Kalyan"
+                className="sidebar-avatar-image"
+              />
+            </div>
+
             <span className="sidebar-avatar-status" />
           </div>
 
